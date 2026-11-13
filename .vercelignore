@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.git/
+.agents/
+.codex/
+.aws/
+.env*
+password.txt
+*.pem
+*.key
+*.tsbuildinfo
+tests/
+supabase/
+PLAN.md
+README.md
+.local-build/
+interview-prep/

@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+coverage/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.pnpm-store/
+password.txt
+.vercel/
+.local-build/
+interview-prep/
