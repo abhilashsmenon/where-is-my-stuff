@@ -1,8 +1,22 @@
 # Where Is My Stuff?
 
-A mobile-first household inventory. Search for things by name or by what’s inside a container, follow the full storage path, and use **Use Soon** to track food dates.
+**You remember packing the ski goggles. Which room is the suitcase in now?**
 
-Run a local demo immediately, or connect your own Supabase project and HTTPS deployment for shared inventory. Each household member signs in with their own email and password. On iPhone, open your deployed address in Safari and choose **Share → Add to Home Screen**.
+This mobile-first household inventory lets you search for an item and see the containers and room that lead to it. Move the suitcase once and every item inside follows it. The same app keeps a **Use Soon** list for food dates.
+
+[Try the demo](#try-the-demo) · [Share a household](#configure-shared-inventory) · [Verification](#verification)
+
+## One move, many items
+
+The inventory tracks which container holds each item. Try these steps with the sample data to see how paths and reminders change.
+
+| Try this | What to check |
+| --- | --- |
+| Search for **gloves** in the demo. | The result shows the storage path through **Blue Suitcase**. |
+| Move **Blue Suitcase** to the **Pantry**. | A new search for **gloves** shows the new room and the same suitcase. |
+| Mark the demo yogurt **Used**. | It leaves the active **Use Soon** reminders. |
+
+A bulk move keeps selected items inside their selected containers. If another household member has edited a selected record, the app rejects the whole move so you can review the changes.
 
 ## Try the demo
 
@@ -15,7 +29,7 @@ pnpm dev
 
 Open [the local app](http://127.0.0.1:3000). Leave the Supabase variables unset to use the demo. It seeds nine rooms and fictional belongings, then saves edits and resized photos in this browser. Demo records stay separate from a shared household.
 
-Try searching for **ski goggles**. Open **Blue Suitcase**, move it to the **Pantry** and search for **gloves** again. The full path follows the suitcase. In **Use Soon**, mark the demo yogurt **Used** to take it out of the active reminders.
+**Ready to share?** Connect Supabase and deploy over HTTPS. Each household member signs in with their own email and password. On iPhone, open the deployed address in Safari and choose **Share → Add to Home Screen**.
 
 ## Configure shared inventory
 
